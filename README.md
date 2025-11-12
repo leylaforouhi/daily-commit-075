@@ -1,4 +1,4 @@
-def is_even_or_odd(numbe):
+def is_even_or_odd(number):
     return "even" if number % 2 == 0 else "odd"
 
 if __name__ == "__main__":
